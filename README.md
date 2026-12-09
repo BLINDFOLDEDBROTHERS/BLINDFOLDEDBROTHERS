@@ -9,7 +9,5 @@ $$\color{orange}{\text{.. lets go bro :>}}$$
 
 
 ![blindfold brothers](https://komarev.com/ghpvc/?username=mackrzz&color=orange) <img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/afee5c24-4605-4247-acd3-2f189aa917cb" /> 
-
-[deco  our  tree  !](https://colormytree.me/2026/01KBB0WXK7G482J05Y1MRYNC2G)
   
-<img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/c3292c55-fd59-42d1-b151-985166d3fb88" />
+[deco  our  tree  !](https://colormytree.me/2026/01KBB0WXK7G482J05Y1MRYNC2G)  <img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/c3292c55-fd59-42d1-b151-985166d3fb88" />
