@@ -9,6 +9,7 @@ $$\color{orange}{\text{.. lets go bro :>}}$$
 
 
 ![blindfold brothers](https://komarev.com/ghpvc/?username=mackrzz&color=orange) 
+
 kory or B 
 sys iwcare like
 all the time .
