@@ -8,7 +8,7 @@ $$\color{orange}{\text{.. lets go bro :>}}$$
 
 
 
-![](https://komarev.com/ghpvc/?username=mackrzz&color=orange) <img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/afee5c24-4605-4247-acd3-2f189aa917cb" /> 
+![blindfold brothers](https://komarev.com/ghpvc/?username=mackrzz&color=orange) <img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/afee5c24-4605-4247-acd3-2f189aa917cb" /> 
 
 [deco  our  tree  !](https://colormytree.me/2026/01KBB0WXK7G482J05Y1MRYNC2G)
   
